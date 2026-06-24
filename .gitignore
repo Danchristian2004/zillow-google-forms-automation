@@ -1,0 +1,26 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente (IMPORTANTE: nunca subir credenciais!)
+.env
+*.env
+
+# ChromeDriver (cada um instala o seu)
+chromedriver
+chromedriver.exe
